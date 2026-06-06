@@ -7,6 +7,7 @@ return {
 		preset = "modern",
 		spec = {
 			-- ACCIONES DIRECTAS (Un solo toque)
+			{ "vv", desc = "Seleccionar todo el texto", icon = "󰒆 " },
 			{ "<leader>f", desc = "Formatear código", icon = "󰉼 " },
 			{ "<leader>e", desc = "Explorador Neo-tree", icon = "󰙅 " },
 			{ "<leader>a", desc = "Harpoon: Agregar archivo", icon = "󱘎 " },
