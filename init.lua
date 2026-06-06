@@ -23,11 +23,14 @@ vim.api.nvim_create_autocmd("BufReadPost", {
 			for _, bufnr in ipairs(bufs) do
 				if
 					vim.api.nvim_buf_get_name(bufnr) == ""
-					and vim.api.nvim_buf_get_option(bufnr, "buftype") == ""
+					and vim.bo[bufnr].buftype == ""
 					and vim.api.nvim_buf_line_count(bufnr) == 1
 					and vim.api.nvim_buf_get_lines(bufnr, 0, 1, false)[1] == ""
 				then
-					vim.api.nvim_buf_delete(bufnr, { force = true })
+					-- Simplemente lo hacemos invisible. Cero riesgo de cerrar Nvim.
+					if vim.api.nvim_buf_is_valid(bufnr) then
+						vim.bo[bufnr].buflisted = false
+					end
 				end
 			end
 		end

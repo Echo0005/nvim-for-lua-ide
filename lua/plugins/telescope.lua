@@ -1,6 +1,5 @@
 return {
 	"nvim-telescope/telescope.nvim",
-	-- Cambiamos 'tag' por 'branch' para tener las últimas correcciones de Neovim 0.11
 	branch = "0.1.x",
 	dependencies = { "nvim-lua/plenary.nvim" },
 	config = function()
@@ -8,9 +7,8 @@ return {
 
 		require("telescope").setup({
 			defaults = {
-				-- Esta línea ayuda a evitar el error de resaltado en algunos buffers
 				preview = {
-					treesitter = false, -- Desactiva TS en preview si da problemas, o déjalo en true si actualizas
+					treesitter = false,
 				},
 				mappings = {
 					i = {

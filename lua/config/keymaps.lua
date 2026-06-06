@@ -93,3 +93,7 @@ end, { desc = "Copiar todo el archivo con su nombre" })
 vim.keymap.set("n", "<leader>w", "<cmd>write<CR>", { desc = "Guardar archivo" })
 vim.keymap.set("n", "<leader>qq", ":q<CR>", { noremap = true, silent = true, desc = "Cerrar ventana actual" })
 vim.keymap.set("n", "<leader>qa", ":qa<CR>", { noremap = true, silent = true, desc = "Cerrar Nvim" })
+
+-- Copiar al portapapeles del sistema
+vim.keymap.set({ "n", "v" }, "<leader>y", [["+y]], { desc = "Copiar seleccion al portapapeles del sistema" })
+vim.keymap.set("n", "<leader>Y", [["+Y]], { desc = "Copiar línea al portapapeles del sistema" })
