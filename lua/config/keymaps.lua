@@ -91,5 +91,5 @@ vim.keymap.set("n", "<leader>yaa", function()
 end, { desc = "Copiar todo el archivo con su nombre" })
 
 vim.keymap.set("n", "<leader>w", "<cmd>write<CR>", { desc = "Guardar archivo" })
-vim.keymap.set("n", "<leader>q", ":q<CR>", { noremap = true, silent = true, desc = "Cerrar ventana actual" })
+vim.keymap.set("n", "<leader>qq", ":q<CR>", { noremap = true, silent = true, desc = "Cerrar ventana actual" })
 vim.keymap.set("n", "<leader>qa", ":qa<CR>", { noremap = true, silent = true, desc = "Cerrar Nvim" })
